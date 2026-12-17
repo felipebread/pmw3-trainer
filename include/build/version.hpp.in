@@ -1,0 +1,4 @@
+#pragma once
+namespace pmw3_trainer::build {
+inline constexpr char kDisplayVersion[] = "@PMW3_TRAINER_DISPLAY_VERSION_ESCAPED@";
+}

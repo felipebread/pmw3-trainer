@@ -1,0 +1,4 @@
+EXPORTS
+    Initialize=_Initialize@4
+    GetRuntimeStatus=_GetRuntimeStatus@12
+    RuntimeBeacon=pmw3_trainer_beacon DATA
