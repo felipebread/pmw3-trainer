@@ -116,7 +116,6 @@ Open PowerShell in the trainer folder. Run `.\pmw3-trainer.exe --help` for the f
 - **An action shows `Unconfirmed`.** Check the game before trying again. The power-up or level change may already have taken effect.
 - **Graphics or mod conflicts.** Use the game’s standard Direct3D 9 renderer. Mods that change the same game code can prevent attachment. DXVK 2.7.1 x86 passed limited checks at 640×480. The game failed to start in tests with dxwrapper 1.9.8700.25.
 - **The game stays open in the background.** This can happen if you close the window during a movie. Let playback finish before quitting.
-- **An antivirus flags a file.** Stop and leave protection enabled. Report the detection name, filename, trainer version and when the alert appeared.
 
 <details>
 <summary>Launcher errors and diagnostic reports</summary>
